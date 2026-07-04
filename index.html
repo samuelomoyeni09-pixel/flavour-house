@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flavour House — Fine Dining & Good Food</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-logo">FH</div>
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<header class="header" id="header">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <div class="logo-mark">FH</div>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home"     class="nav-link">Home</a>
+      <a href="#about"    class="nav-link">Our Story</a>
+      <a href="#menu"     class="nav-link">Menu</a>
+      <a href="#gallery"  class="nav-link">Gallery</a>
+      <a href="#reserve"  class="nav-link">Reservations</a>
+    </nav>
+    <a href="#reserve" class="nav-reserve">
+      <span>Book a Table</span>
+      <i class="fas fa-arrow-right"></i>
+    </a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-img-bg" style="background-image:url('images/hero.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-left">
+    <div class="hero-left-inner">
+      <div class="hero-eyebrow">
+        <span class="hero-line"></span>
+        <span>Est. 2012 — Victoria Island, Lagos</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-word">Fine</span>
+        <span class="hero-word italic">Dining,</span>
+        <span class="hero-word">Finer</span>
+        <span class="hero-word italic gold">Memories.</span>
+      </h1>
+      <p class="hero-sub">From our kitchen to your table — handcrafted dishes built on the finest local ingredients and generations of culinary passion.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">
+          <span>Explore Menu</span>
+        </a>
+        <a href="#reserve" class="btn-text">
+          <span class="btn-text-circle"><i class="fas fa-arrow-right"></i></span>
+          Reserve Now
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-float-card">
+    <div class="float-icon">⭐</div>
+    <div>
+      <div class="float-num">4.9</div>
+      <div class="float-label">Guest Rating</div>
+    </div>
+  </div>
+  <div class="hero-float-card2">
+    <div class="float2-icon"><i class="fas fa-utensils"></i></div>
+    <div class="float2-text">50+ Signature Dishes</div>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+
+<!-- MARQUEE BAND -->
+<div class="marquee-band">
+  <div class="marquee-track">
+    <span>Signature Dishes</span><span class="marquee-dot">◆</span>
+    <span>Fresh Ingredients</span><span class="marquee-dot">◆</span>
+    <span>Award Winning</span><span class="marquee-dot">◆</span>
+    <span>Fine Dining</span><span class="marquee-dot">◆</span>
+    <span>Halal Certified</span><span class="marquee-dot">◆</span>
+    <span>Open Daily</span><span class="marquee-dot">◆</span>
+    <span>Signature Dishes</span><span class="marquee-dot">◆</span>
+    <span>Fresh Ingredients</span><span class="marquee-dot">◆</span>
+    <span>Award Winning</span><span class="marquee-dot">◆</span>
+    <span>Fine Dining</span><span class="marquee-dot">◆</span>
+    <span>Halal Certified</span><span class="marquee-dot">◆</span>
+    <span>Open Daily</span><span class="marquee-dot">◆</span>
+  </div>
+</div>
+
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-container">
+
+    <div class="about-left reveal">
+      <div class="about-img-stack">
+        <div class="about-img-1">
+          <div class="img-placeholder">
+            <img src="images/food-spread.jpg" alt="Our food">
+          </div>
+        </div>
+        <div class="about-img-2">
+          <div class="img-placeholder">
+            <img src="images/food-salad.jpg" alt="Fresh ingredients">
+          </div>
+        </div>
+        <div class="about-year-badge">
+          <div class="year-num">12</div>
+          <div class="year-text">Years<br>Serving</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-right reveal">
+      <div class="section-eyebrow"><span></span> Our Story</div>
+      <h2 class="section-heading">A Family Kitchen<br>That Grew Into<br><em>Something Greater</em></h2>
+      <div class="ornament">✦ ✦ ✦</div>
+      <p class="body-text">What started as a small family kitchen in 2012 grew into one of Lagos' most beloved dining destinations. Our founder believed that the best meals come not from expensive ingredients, but from time, intention, and love.</p>
+      <p class="body-text">Today, our team of passionate chefs honour that tradition every day — sourcing locally, cooking boldly, and welcoming every guest like family.</p>
+      <div class="about-stats">
+        <div class="astat">
+          <div class="astat-num">10k<span>+</span></div>
+          <div class="astat-label">Guests Served</div>
+        </div>
+        <div class="astat-divider"></div>
+        <div class="astat">
+          <div class="astat-num">50<span>+</span></div>
+          <div class="astat-label">Signature Dishes</div>
+        </div>
+        <div class="astat-divider"></div>
+        <div class="astat">
+          <div class="astat-num">3<span>×</span></div>
+          <div class="astat-label">Award Winner</div>
+        </div>
+      </div>
+      <a href="#reserve" class="btn-primary">Reserve Your Table</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="menu-header">
+    <div class="section-eyebrow light"><span></span> What We Serve</div>
+    <h2 class="section-heading light">Our <em>Menu</em></h2>
+    <p class="menu-header-sub">Every dish is prepared to order using the freshest ingredients of the day.</p>
+  </div>
+
+  <div class="menu-tabs-wrap">
+    <div class="menu-tabs">
+      <button class="menu-tab active" data-cat="starters">Starters</button>
+      <button class="menu-tab" data-cat="mains">Main Course</button>
+      <button class="menu-tab" data-cat="grills">Grills & Specials</button>
+      <button class="menu-tab" data-cat="desserts">Desserts</button>
+      <button class="menu-tab" data-cat="drinks">Drinks</button>
+    </div>
+  </div>
+
+  <div class="menu-body" id="menuBody">
+
+    <!-- STARTERS -->
+    <div class="menu-cat dish-grid" data-cat="starters">
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-stew1.jpg" alt="Pepper Soup"><span class="dish-badge pop">Most Popular</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Pepper Soup</div>
+          <div class="dish-desc">Rich aromatic broth with tender assorted meat, traditional spices, and fresh utazi</div>
+          <div class="dish-price">₦4,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-platter.jpg" alt="Small Chops Platter"><span class="dish-badge share">For Sharing</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Small Chops Platter</div>
+          <div class="dish-desc">Puff puff, spring rolls, samosa, and chicken skewers with three dipping sauces</div>
+          <div class="dish-price">₦6,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-burger.jpg" alt="Crispy Wings"><span class="dish-badge hot">Spicy</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Crispy Wings (6 pcs)</div>
+          <div class="dish-desc">Golden fried chicken wings in BBQ, peri peri, or honey glaze</div>
+          <div class="dish-price">₦5,000</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-salad.jpg" alt="House Garden Salad"><span class="dish-badge veg">Vegetarian</span></div>
+        <div class="dish-info">
+          <div class="dish-name">House Garden Salad</div>
+          <div class="dish-desc">Fresh seasonal greens, cherry tomatoes, cucumber with our signature vinaigrette</div>
+          <div class="dish-price">₦3,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-stew2.jpg" alt="Creamy Mushroom Soup"><span class="dish-badge veg">Vegetarian</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Creamy Mushroom Soup</div>
+          <div class="dish-desc">Velvety cream of mushroom with toasted bread and a drizzle of truffle oil</div>
+          <div class="dish-price">₦3,800</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-spread.jpg" alt="Fried Plantain Chips"></div>
+        <div class="dish-info">
+          <div class="dish-name">Fried Plantain Chips</div>
+          <div class="dish-desc">Thinly sliced ripe plantain crisps with spiced pepper dip</div>
+          <div class="dish-price">₦2,500</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAINS -->
+    <div class="menu-cat dish-grid" data-cat="mains" style="display:none">
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-rice.jpg" alt="Signature Jollof Rice"><span class="dish-badge pop">Best Seller</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Signature Jollof Rice</div>
+          <div class="dish-desc">Slow-cooked party-style jollof with coleslaw, plantain, and your choice of protein</div>
+          <div class="dish-price">₦5,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-bowl.jpg" alt="Egusi & Pounded Yam"><span class="dish-badge pop">Popular</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Egusi & Pounded Yam</div>
+          <div class="dish-desc">Traditional egusi with assorted meats and fresh vegetables, smooth pounded yam</div>
+          <div class="dish-price">₦7,000</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-grill.jpg" alt="Grilled Chicken Shawarma"><span class="dish-badge halal">Halal</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Grilled Chicken Shawarma</div>
+          <div class="dish-desc">Tender marinated chicken in a warm wrap with garlic sauce and house pickles</div>
+          <div class="dish-price">₦4,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-pizza.jpg" alt="Creamy Pasta Primavera"></div>
+        <div class="dish-info">
+          <div class="dish-name">Creamy Pasta Primavera</div>
+          <div class="dish-desc">Al dente fettuccine in rich cream sauce with grilled chicken and garden vegetables</div>
+          <div class="dish-price">₦6,000</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-stew1.jpg" alt="Ofada Rice & Stew"><span class="dish-badge hot">Spicy</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Ofada Rice & Stew</div>
+          <div class="dish-desc">Local ofada rice with native ayamase stew and assorted meat — wrapped in banana leaf</div>
+          <div class="dish-price">₦6,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-stew2.jpg" alt="Banga Soup & Starch"></div>
+        <div class="dish-info">
+          <div class="dish-name">Banga Soup & Starch</div>
+          <div class="dish-desc">Rich palm fruit soup from the Niger Delta, served with soft usi starch</div>
+          <div class="dish-price">₦7,500</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GRILLS -->
+    <div class="menu-cat dish-grid" data-cat="grills" style="display:none">
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-grill.jpg" alt="Suya Platter"><span class="dish-badge pop">Fan Favourite</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Suya Platter</div>
+          <div class="dish-desc">Char-grilled skewers of seasoned beef with groundnut spice, sliced onions, and tomatoes</div>
+          <div class="dish-price">₦5,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/gallery-grill.jpg" alt="Whole Grilled Tilapia"><span class="dish-badge chef">Chef's Pick</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Whole Grilled Tilapia</div>
+          <div class="dish-desc">Fresh tilapia in jerk spices, grilled whole, with chips and pepper sauce</div>
+          <div class="dish-price">₦8,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-spicy.jpg" alt="BBQ Ribs"><span class="dish-badge chef">Signature</span></div>
+        <div class="dish-info">
+          <div class="dish-name">BBQ Ribs (Half Rack)</div>
+          <div class="dish-desc">Slow-smoked ribs in smoky BBQ glaze, served with fries and coleslaw</div>
+          <div class="dish-price">₦12,000</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-burger.jpg" alt="Flavour Smash Burger"><span class="dish-badge share">+ Fries</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Flavour Smash Burger</div>
+          <div class="dish-desc">Double smash patty, cheese, caramelised onions, pickles, house sauce in brioche bun</div>
+          <div class="dish-price">₦6,500</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DESSERTS -->
+    <div class="menu-cat dish-grid" data-cat="desserts" style="display:none">
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/gallery-dessert.jpg" alt="Chocolate Lava Cake"><span class="dish-badge pop">Most Loved</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Chocolate Lava Cake</div>
+          <div class="dish-desc">Warm dark chocolate cake with a molten centre, served with vanilla ice cream</div>
+          <div class="dish-price">₦3,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-sauce.jpg" alt="Crème Caramel"><span class="dish-badge chef">Chef's Special</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Crème Caramel</div>
+          <div class="dish-desc">Silky custard with golden caramel top, chilled and served with fresh berry coulis</div>
+          <div class="dish-price">₦3,000</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-spread.jpg" alt="Chin Chin & Ice Cream"><span class="dish-badge veg">Nigerian Twist</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Chin Chin & Ice Cream</div>
+          <div class="dish-desc">House-made chin chin bites with scoops of local coconut ice cream</div>
+          <div class="dish-price">₦2,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/food-cook.jpg" alt="Puff Puff Bites"></div>
+        <div class="dish-info">
+          <div class="dish-name">Puff Puff Bites</div>
+          <div class="dish-desc">Freshly fried soft puff puffs dusted with powdered sugar, served with jam</div>
+          <div class="dish-price">₦2,000</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DRINKS -->
+    <div class="menu-cat dish-grid" data-cat="drinks" style="display:none">
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/drink-zobo.jpg" alt="Fresh Zobo"><span class="dish-badge veg">House Made</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Fresh Zobo</div>
+          <div class="dish-desc">Chilled hibiscus drink with ginger, cloves and a hint of citrus</div>
+          <div class="dish-price">₦1,500</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/drink-punch.jpg" alt="Tropical Fruit Punch"><span class="dish-badge veg">No Sugar</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Tropical Fruit Punch</div>
+          <div class="dish-desc">Mango, pineapple, passion fruit and orange — naturally sweet, no added sugar</div>
+          <div class="dish-price">₦2,000</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/drink-coffee.jpg" alt="Signature Coffee"></div>
+        <div class="dish-info">
+          <div class="dish-name">Signature Coffee</div>
+          <div class="dish-desc">Latte, cappuccino, mocha, or Americano — barista crafted to your preference</div>
+          <div class="dish-price">₦2,200</div>
+        </div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="dish-img"><img src="images/drink-cocktail.jpg" alt="Virgin Cocktails"><span class="dish-badge halal">Alcohol-Free</span></div>
+        <div class="dish-info">
+          <div class="dish-name">Virgin Cocktails</div>
+          <div class="dish-desc">Sunrise, Blue Lagoon, Mojito, or Piña Colada — zero alcohol options available</div>
+          <div class="dish-price">From ₦2,500</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="menu-footer-note">
+    Prices are per serving &nbsp;·&nbsp; Ask your server about daily specials &nbsp;·&nbsp; Please inform us of any allergies
+  </div>
+</section>
+
+
+<!-- EXPERIENCE STRIP -->
+<section class="experience-strip">
+  <div class="exp-grid">
+    <div class="exp-item reveal">
+      <div class="exp-icon"><i class="fas fa-seedling"></i></div>
+      <h4>Farm to Table</h4>
+      <p>All ingredients sourced fresh daily from local farms and markets</p>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-icon"><i class="fas fa-award"></i></div>
+      <h4>Award Winning</h4>
+      <p>Three-time winner at the Lagos Culinary Excellence Awards</p>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-icon"><i class="fas fa-heart"></i></div>
+      <h4>Made With Love</h4>
+      <p>Every dish is handcrafted — no shortcuts, no compromise</p>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-icon"><i class="fas fa-users"></i></div>
+      <h4>Private Events</h4>
+      <p>Birthday dinners, anniversaries, and corporate events welcomed</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="gallery-header">
+    <div class="section-eyebrow"><span></span> Gallery</div>
+    <h2 class="section-heading">Inside <em>Flavour House</em></h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="g-item g-tall reveal">
+      <div class="g-bg" style="background-image:url('images/food-big.jpg')"></div>
+      <div class="g-label">The Full Spread</div>
+    </div>
+    <div class="g-item reveal">
+      <div class="g-bg" style="background-image:url('images/food-platter.jpg')"></div>
+      <div class="g-label">Small Chops Platter</div>
+    </div>
+    <div class="g-item reveal">
+      <div class="g-bg" style="background-image:url('images/gallery-grill.jpg')"></div>
+      <div class="g-label">From the Grill</div>
+    </div>
+    <div class="g-item g-wide reveal">
+      <div class="g-bg" style="background-image:url('images/food-rice.jpg')"></div>
+      <div class="g-label">Signature Jollof & Specials</div>
+    </div>
+    <div class="g-item reveal">
+      <div class="g-bg" style="background-image:url('images/gallery-dessert.jpg')"></div>
+      <div class="g-label">Sweet Endings</div>
+    </div>
+    <div class="g-item reveal">
+      <div class="g-bg" style="background-image:url('images/gallery-dining.jpg')"></div>
+      <div class="g-label">The Dining Room</div>
+    </div>
+    <div class="g-item g-tall reveal">
+      <div class="g-bg" style="background-image:url('images/gallery-terrace.jpg')"></div>
+      <div class="g-label">Our Terrace</div>
+    </div>
+    <div class="g-item g-wide reveal">
+      <div class="g-bg" style="background-image:url('images/food-spread.jpg')"></div>
+      <div class="g-label">Chef's Table</div>
+    </div>
+  </div>
+  <p class="gallery-ig"><a href="https://instagram.com/omoyeni_samuel" target="_blank"><i class="fab fa-instagram"></i> @omoyeni_samuel</a></p>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="testimonials-inner">
+    <div class="testimonials-left">
+      <div class="section-eyebrow"><span></span> Guest Reviews</div>
+      <h2 class="section-heading">What Our<br>Guests <em>Say</em></h2>
+      <div class="review-score">
+        <div class="review-big-num">4.9</div>
+        <div>
+          <div class="review-stars">★★★★★</div>
+          <div class="review-count">Based on 2,400+ reviews</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-right">
+      <div class="tcard reveal">
+        <div class="tcard-quote">"</div>
+        <p>The jollof rice here is genuinely the best I've had. Rich, smoky, perfectly seasoned. We come back every single Friday without fail.</p>
+        <div class="tcard-author">
+          <div class="tcard-av" style="background:#8b1a1a">A</div>
+          <div>
+            <strong>Adaeze Okonkwo</strong>
+            <div class="tcard-role">Food Blogger · Lagos</div>
+          </div>
+          <div class="tcard-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="tcard tcard-gold reveal">
+        <div class="tcard-quote">"</div>
+        <p>Celebrated our anniversary here. Attentive staff, stunning ambiance, and the lava cake was absolutely divine. A truly memorable evening.</p>
+        <div class="tcard-author">
+          <div class="tcard-av" style="background:#4a3000">K</div>
+          <div>
+            <strong>Kemi & Tunde Adeyemi</strong>
+            <div class="tcard-role">Regular Guests</div>
+          </div>
+          <div class="tcard-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="tcard reveal">
+        <div class="tcard-quote">"</div>
+        <p>Booked for a corporate dinner — 15 guests including dietary restrictions. They handled everything perfectly. Will definitely use again.</p>
+        <div class="tcard-author">
+          <div class="tcard-av" style="background:#1a3a1a">E</div>
+          <div>
+            <strong>Emmanuel Duru</strong>
+            <div class="tcard-role">Corporate Client</div>
+          </div>
+          <div class="tcard-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SPECIAL OFFER BANNER -->
+<div class="offer-banner">
+  <div class="offer-content">
+    <div class="offer-tag">Every Friday</div>
+    <h3 class="offer-title">Friday Night Special — 2 Mains + 2 Drinks for <span class="offer-price">₦14,000</span></h3>
+    <p class="offer-sub">Available from 6 PM — dine-in only. Limited tables. Pre-booking recommended.</p>
+  </div>
+  <a href="#reserve" class="btn-primary btn-sm">Book for Friday</a>
+</div>
+
+
+<!-- RESERVATION -->
+<section class="reserve-section" id="reserve">
+  <div class="reserve-container">
+
+    <div class="reserve-left reveal">
+      <div class="section-eyebrow"><span></span> Reservations</div>
+      <h2 class="section-heading">Book Your<br><em>Table</em></h2>
+      <p class="body-text">Reserve in advance to guarantee your preferred time and seating. We welcome intimate dinners, birthday celebrations, and large group bookings.</p>
+      <div class="reserve-info-list">
+        <div class="ri-item">
+          <div class="ri-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <div class="ri-label">Location</div>
+            <div class="ri-val">Lagos, Nigeria</div>
+          </div>
+        </div>
+        <div class="ri-item">
+          <div class="ri-icon"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <div class="ri-label">WhatsApp</div>
+            <div class="ri-val">+234 805 496 5524</div>
+          </div>
+        </div>
+        <div class="ri-item">
+          <div class="ri-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <div class="ri-label">Opening Hours</div>
+            <div class="ri-val">Monday – Sunday: 11 AM – 11 PM</div>
+          </div>
+        </div>
+        <div class="ri-item">
+          <div class="ri-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="ri-label">Email</div>
+            <div class="ri-val">samuelomoyeni.09@gmail.com</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reserve-right">
+      <form class="reserve-form" id="reserveForm" onsubmit="submitReservation(event)">
+        <h3 class="rform-title">Make a Reservation</h3>
+        <div class="frow">
+          <div class="fgroup">
+            <label>Full Name *</label>
+            <input type="text" placeholder="Your name" required>
+          </div>
+          <div class="fgroup">
+            <label>Phone Number *</label>
+            <input type="tel" placeholder="+234 800 000 0000" required>
+          </div>
+        </div>
+        <div class="frow">
+          <div class="fgroup">
+            <label>Date *</label>
+            <input type="date" required id="reserveDate">
+          </div>
+          <div class="fgroup">
+            <label>Time *</label>
+            <select required>
+              <option value="">Select time</option>
+              <option>11:00 AM</option><option>12:00 PM</option>
+              <option>1:00 PM</option><option>2:00 PM</option>
+              <option>3:00 PM</option><option>4:00 PM</option>
+              <option>5:00 PM</option><option>6:00 PM</option>
+              <option>7:00 PM</option><option>8:00 PM</option>
+              <option>9:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="frow">
+          <div class="fgroup">
+            <label>Guests *</label>
+            <select required>
+              <option value="">How many?</option>
+              <option>1 person</option><option>2 people</option>
+              <option>3 people</option><option>4 people</option>
+              <option>5 people</option><option>6 people</option>
+              <option>7–10 people</option><option>10+ people</option>
+            </select>
+          </div>
+          <div class="fgroup">
+            <label>Occasion</label>
+            <select>
+              <option value="">Select (optional)</option>
+              <option>Birthday Celebration</option>
+              <option>Anniversary</option>
+              <option>Business Dinner</option>
+              <option>Date Night</option>
+              <option>Family Gathering</option>
+            </select>
+          </div>
+        </div>
+        <div class="fgroup">
+          <label>Special Requests</label>
+          <textarea rows="3" placeholder="Dietary needs, seating preference, decorations..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;padding:16px 0">
+          <i class="fas fa-calendar-check"></i> Confirm Reservation
+        </button>
+        <p class="rform-note">We'll confirm via WhatsApp within 2 hours.</p>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <div class="fs-icon"><i class="fas fa-check-circle"></i></div>
+        <h3>Reservation Received!</h3>
+        <p>Thank you. Our team will confirm your booking via phone or WhatsApp shortly.</p>
+        <a href="#menu" class="btn-primary" style="margin-top:20px">Browse Menu</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo-mark">FH</div>
+      <div class="footer-brand-name">Flavour<strong>House</strong></div>
+    </div>
+    <p class="footer-tagline">Fine dining. Good food. Great memories.</p>
+    <div class="footer-socials">
+      <a href="https://instagram.com/omoyeni_samuel" target="_blank" class="fsoc"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="fsoc"><i class="fab fa-facebook"></i></a>
+      <a href="https://wa.me/2348054965524" target="_blank" class="fsoc"><i class="fab fa-whatsapp"></i></a>
+      <a href="#" class="fsoc"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-links-wrap">
+    <div class="footer-col">
+      <h5>Navigate</h5>
+      <a href="#home">Home</a>
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reserve">Reservations</a>
+    </div>
+    <div class="footer-col">
+      <h5>Hours</h5>
+      <div class="fhour"><span>Mon – Fri</span><span>11AM – 11PM</span></div>
+      <div class="fhour"><span>Saturday</span><span>10AM – 12AM</span></div>
+      <div class="fhour"><span>Sunday</span><span>12PM – 10PM</span></div>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <a href="#">Lagos, Nigeria</a>
+      <a href="https://wa.me/2348054965524">+234 805 496 5524</a>
+      <a href="mailto:samuelomoyeni.09@gmail.com">samuelomoyeni.09@gmail.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Flavour House. All rights reserved.</span>
+    <span>Made with <i class="fas fa-heart" style="color:#c8972a"></i> for food lovers</span>
+  </div>
+  <div class="footer-credit">
+    Designed by <strong>Yeni Graphics</strong>
+  </div>
+</footer>
+
+<a class="call-now-btn" href="tel:+2348054965524">
+  <i class="fas fa-phone"></i>
+  <span>Call Now</span>
+</a>
+
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
